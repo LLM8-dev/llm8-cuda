@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: Copyright Logically Magic Inc. <hello@logicallymagic.com>
+# SPDX-FileCopyrightText: Copyright Hamid Jahanzad <Hamid@Jahanzad.com>
+# SPDX-FileCopyrightText: Copyright Contributors to the LLM8:CUDA
+# SPDX-License-Identifier: Apache-2.0
+
+[package]
+name = "cuda"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/LLM8-dev/llm8-cuda"
+description = "Hand-written CUDA kernels and device wrapper for the llm8 trainer"
+rust-version = "1.85"
+
+[dependencies]
+cudarc = { version = "0.19", features = ["driver", "nvrtc", "cuda-13000"] }
